@@ -1,0 +1,11 @@
+.venv*/
+.tools/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+evidence/
+.state/
+*.sqlite*
+*.log
+.env*
+.checks/

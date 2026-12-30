@@ -1,0 +1,3 @@
+* text=auto eol=lf
+sample/course-pack.json -text
+sample/verify_examples.py -text

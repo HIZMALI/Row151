@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Row 151 · SQL assignment tester</title>
+  <link rel="icon" href="/static/mark.svg">
+  <link rel="preload" href="/static/hand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/sheet.css">
+  <script defer src="/static/sheet.js"></script>
+  <script defer src="/static/set.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.4 2.6Q12 12.4 12 14m0 3v.1"/></symbol>
+  <symbol id="sql" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="M4 10h10a6 6 0 0 1 0 12h-3M9 5l-5 5 5 5"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+  <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8.5" ry="3.5"/><path d="M3.5 5v14c0 4.5 17 4.5 17 0V5m-17 7c0 4.5 17 4.5 17 0"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 6L21 5"/></symbol>
+  <symbol id="person" viewBox="0 0 20 22"><path d="M5.9 5.3C5.8.3 14 .1 14 5c.1 5.4-8.2 5.6-8.1.3Zm-3.4 14C2 14.7 4.6 12 9.9 12c5.2 0 7.9 2.5 7.6 7.4-4.6.4-9.4.4-15-.1Z"/></symbol>
+</svg>
+<header>
+  <div class="brand">Row <span>151<svg viewBox="0 0 86 55" aria-hidden="true"><path d="M62 5C47 0 8 8 4 30S57 55 77 33C96 10 58-2 17 12M75 12Q60 1 30 9"/></svg></span></div>
+  <p>I test my SQL assignments before they test my students.</p>
+  <button id="about"><svg><use href="#help"/></svg>How it works</button>
+</header>
+<main>
+  <nav aria-label="SQL assignments">
+    <button data-case="roster" aria-pressed="true"><span>01</span>Student roster</button>
+    <button data-case="repeat" aria-pressed="false"><span>02</span>Repeat scores</button>
+    <button data-case="cutoff" aria-pressed="false"><span>03</span>Score cutoff</button>
+  </nav>
+  <article>
+    <div class="holes" aria-hidden="true"><i></i><i></i><i></i></div>
+    <section class="task">
+      <div>
+        <div class="label" id="assignment">SQL assignment</div>
+        <h1 id="goal">Loading the practice data…</h1>
+      </div>
+      <svg class="sketch" viewBox="0 0 220 142" fill="none" aria-hidden="true">
+        <g transform="rotate(-8 105 66)" stroke="#343631" stroke-width="2.2">
+          <path d="M38 30C36 8 147 5 149 29S36 52 38 30ZM38 30l-1 70c0 22 108 23 111-1l1-70M37 52c2 23 109 24 112 1M37 76c1 22 105 23 111 2"/>
+          <path stroke-width="1.3" d="M45 27c14-13 79-15 98 1M41 39l-1 13m1 13v10m-1 12v14M45 59c14 11 59 12 75 6m-75 19c15 8 38 10 62 9m-60 14q24 11 56 8"/>
+          <path stroke-width="1.4" d="m45 44 4 13m0-11 5 14m1-13 4 12m2-10 3 9m3-8 2 6M45 69l4 13m0-11 5 13m1-12 4 12m2-11 3 10m3-8 2 6M45 94l4 11m0-9 4 11m1-10 5 12m2-10 3 10m2-8 3 8"/>
+        </g>
+        <g stroke="currentColor" stroke-width="3">
+          <path d="M162 94l33 27q3 6-7 10l-34-30" fill="var(--paper)"/>
+          <path d="M116 78c-2-38 56-41 56-3s-55 42-56 3Z" fill="var(--paper)"/>
+          <path stroke-width="1.8" d="M121 78c-2-31 46-35 46-2s-45 34-46 2Zm42 24 26 24m-22-24 25 21"/>
+          <path d="m132 77 8 9q8-13 19-20M171 37l10-14m-3 22 17-6m-37-8 2-13"/>
+        </g>
+        <path stroke="#42413c" stroke-width="1.6" d="m28 127 65-6m-46 9 69-8m-35 7 13-1"/>
+      </svg>
+    </section>
+    <div class="work" hidden>
+      <section class="roster">
+        <h2 class="label" id="class-label"></h2>
+        <div id="people" role="img" aria-labelledby="class-label"></div>
+        <div id="annotation" hidden></div>
+      </section>
+      <section class="answers">
+        <div class="line">
+          <h2 class="label">Query results</h2>
+          <button id="show"><svg><use href="#sql"/></svg>Show SQL</button>
+        </div>
+        <table aria-label="Query results"><thead></thead><tbody></tbody></table>
+        <div id="note"></div>
+      </section>
+    </div>
+    <div class="actions" hidden>
+      <div id="challenge" aria-live="polite"></div>
+      <div class="buttons">
+        <button id="reset" hidden><svg><use href="#undo"/></svg>Undo</button>
+        <button id="run" class="primary"><span>Find the missing test</span><svg><use href="#arrow"/></svg></button>
+        <a id="download" class="primary" href="/api/roster/proof.sql" download="proof.sql" hidden>
+          <svg><use href="#down"/></svg>Download proof
+        </a>
+      </div>
+    </div>
+    <button id="build" hidden aria-haspopup="dialog">
+      Build a test set for all 3 assignments <svg><use href="#arrow"/></svg>
+    </button>
+    <div id="notice" role="alert"></div>
+    <button id="retry" hidden>Try again</button>
+    <noscript>Enable JavaScript to run this assignment.</noscript>
+  </article>
+</main>
+<footer>
+  <span><svg><use href="#db"/></svg><span id="source"></span></span>
+  <span id="budget"></span>
+</footer>
+<dialog id="details" aria-labelledby="title">
+  <div class="line"><h2 id="title"></h2><button id="close" aria-label="Close dialog">×</button></div>
+  <div id="content" tabindex="0" autofocus></div>
+</dialog>
+<dialog id="suite" aria-labelledby="suite-title">
+  <div class="line suite-head">
+    <button id="back"><svg><use href="#arrow"/></svg>Back to assignment</button>
+    <span class="label">Instructor copy</span>
+  </div>
+  <section id="suite-body">
+    <h2 id="suite-title">Before I hand out the assignment</h2>
+    <div id="tally"></div>
+    <div id="announcement" class="sr-only" role="status" aria-atomic="true"></div>
+    <div id="comparison" hidden>
+      <div class="choices">
+        <h3 class="label">Test rows</h3>
+        <div id="choices"></div>
+        <div class="prompt">Try leaving one row out.</div>
+      </div>
+      <div class="measured">
+        <h3 class="label" id="class-size">Selected class</h3>
+        <table id="variants" aria-describedby="absence" aria-label="Selected test set results">
+          <thead><tr><th>Wrong query</th><th>Student</th><th>Expected</th><th>Actual</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <div id="lost"></div>
+        <div id="absence"></div>
+      </div>
+    </div>
+    <div id="set-error" role="alert"></div>
+    <details id="why" hidden>
+      <summary>Why these rows?</summary>
+      <div id="explain"></div>
+    </details>
+  </section>
+  <div class="line suite-foot">
+    <span id="set-source"></span>
+    <button class="primary" id="get-set" disabled><svg><use href="#down"/></svg>Download test set</button>
+  </div>
+</dialog>
+<template id="guide">
+  <h3>1. Start with fictional classroom records</h3>
+  <p id="guide-source"></p>
+  <p>Row 151 compares each query with its assignment’s reference, including duplicate rows.</p>
+  <h3>2. Look for missing tests</h3>
+  <p id="guide-single"></p>
+  <p id="guide-set"></p>
+  <p>Time is checked between trials. A query already running can finish.</p>
+  <h3>3. Recheck the result</h3>
+  <p>Each selection runs on a clean copy. Download the instructor’s SQL to replay it in an empty SQLite database. Undo restores the original sample.</p>
+  <p>Matching results here do not prove two queries equivalent. Row 151 never grades students or saves your choices.</p>
+</template>
+</body>
+</html>
